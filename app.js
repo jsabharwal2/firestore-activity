@@ -54,7 +54,7 @@ let teams = [
 //   db.collection("teams").add(t);
 // });
 
-// show all teams in spain
+// Show all teams in Spain
 // db.collection("teams")
 //   .where("country", "==", "Spain")
 //   .get()
